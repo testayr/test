@@ -1,0 +1,8 @@
+Flask==2.3.2
+Flask-SocketIO==5.3.4
+python-dotenv==1.0.0
+telebot==0.0.5
+psutil==5.9.5
+uptime==3.0.1
+cachelib==0.9.0
+Werkzeug==2.3.7
